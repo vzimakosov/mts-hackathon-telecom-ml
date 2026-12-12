@@ -12,7 +12,7 @@
 
 ## Материалы
 
-* Презентация: [ссылка]
+* Презентация: [presentation/presentation_dev_null.pptx](presentation/presentation_dev_null.pptx)
 * Видео: [ссылка]
 
 ## Данные
