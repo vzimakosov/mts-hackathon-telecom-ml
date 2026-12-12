@@ -91,4 +91,13 @@ pip install -r requirements.txt
 
 ## Библиотеки и лицензии
 
-pandas (BSD-3-Clause), numpy (BSD-3-Clause), matplotlib (Matplotlib License, на основе PSF), scikit-learn (BSD-3-Clause), statsmodels (BSD-3-Clause), imbalanced-learn (MIT), folium (MIT), pyarrow (Apache-2.0), openpyxl (MIT), ipykernel (BSD-3-Clause).
+* pandas - BSD-3-Clause
+* numpy - BSD-3-Clause
+* matplotlib - Matplotlib License (на основе PSF)
+* scikit-learn - BSD-3-Clause
+* statsmodels - BSD-3-Clause
+* imbalanced-learn - MIT
+* folium - MIT
+* pyarrow - Apache-2.0
+* openpyxl - MIT
+* ipykernel - BSD-3-Clause
