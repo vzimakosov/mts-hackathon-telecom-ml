@@ -13,7 +13,7 @@
 ## Материалы
 
 * Презентация: [presentation/presentation_dev_null.pptx](presentation/presentation_dev_null.pptx)
-* Видео: [ссылка]
+* Видео: [запись защиты](https://disk.yandex.ru/i/q5rNhTIZRdKQaw)
 
 ## Данные
 
